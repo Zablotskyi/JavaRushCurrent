@@ -15,7 +15,7 @@ public class Solution {
         newPupil.displayStudentProfile();
 
         // Спроба прямої зміни приватного поля — це порушення інкапсуляції.
-        newPupil.studentAge = 20;
+        /*newPupil.studentAge = 20;*/
     }
 }
 
