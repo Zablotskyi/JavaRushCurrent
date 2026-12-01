@@ -7,9 +7,9 @@ public class Solution {
         String s2 = "HELLO";
 
         // Порівнюємо рядки без урахування регістру за допомогою equalsIgnoreCase()
-
+        boolean result = s1.equalsIgnoreCase(s2);
 
         // Виводимо результат порівняння (true або false)
-
+        System.out.println(result);
     }
 }
