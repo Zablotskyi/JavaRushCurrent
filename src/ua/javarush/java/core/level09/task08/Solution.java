@@ -10,12 +10,12 @@ public class Solution {
         int totalQuestions = 50; // Загальна кількість запитань
 
         // Обчислюємо відсоток правильних відповідей
-
+        double percent = (double) correctAnswers / totalQuestions * 100;
 
         // Форматуємо рядок із використанням Locale.GERMANY
-
+        String result = String.format(Locale.GERMANY, "Анна: %.1f%% правильних відповідей", percent);
 
         // Виводимо результат на екран
-
+        System.out.println(result);
     }
 }
