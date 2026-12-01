@@ -6,9 +6,9 @@ public class Solution {
         String phrase = "I love programming in Java";
 
         // Використовуємо метод indexOf() для пошуку позиції слова "Java"
-
+        int position = phrase.indexOf("Java");
 
         // Виводимо результат на екран
-        
+        System.out.println(position);
     }
 }
