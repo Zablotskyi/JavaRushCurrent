@@ -8,9 +8,9 @@ public class Solution {
 
         // Формуємо підсумковий рядок через String.format
         // %s — підстановка рядка, %d — підстановка цілого числа
-
+        String result = String.format("Ім'я: %s, вік: %d років.", userName, userAge);
 
         // Виводимо результат на екран
-        
+        System.out.println(result);
     }
 }
