@@ -7,12 +7,16 @@ public class Solution {
         String second = "banana";
 
         // Порівнюємо рядки лексикографічно:
-
+        int one = first.compareTo(second);
+        System.out.println(one);
 
         // Міняємо значення змінних місцями
-
+        String temp = first;
+        first = second;
+        second = temp;
 
         // Повторюємо порівняння після обміну
-
+        int two = first.compareTo(second);
+        System.out.println(two);
     }
 }
