@@ -6,9 +6,9 @@ public class Solution {
         double productPrice = 123.456;
 
         // Форматуємо рядок із ціною, залишаючи рівно дві цифри після коми
-
+        String result = String.format("Ціна: %.2f євро.", productPrice);
 
         // Виводимо відформатований рядок на екран
-
+        System.out.println(result);
     }
 }
