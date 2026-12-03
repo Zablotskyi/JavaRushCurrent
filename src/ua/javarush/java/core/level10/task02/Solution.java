@@ -6,9 +6,9 @@ public class Solution {
         char ch = '7';
 
         // Використовуємо клас-обгортку Character для перевірки, чи є символ цифрою
-
+        boolean isNumber = Character.isDigit(ch);
 
         // Виведення результату перевірки на екран
-
+        System.out.println(isNumber);
     }
 }
