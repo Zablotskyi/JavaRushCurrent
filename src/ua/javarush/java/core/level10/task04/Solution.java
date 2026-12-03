@@ -6,12 +6,12 @@ public class Solution {
         String sensorReadingText = "NaN";
 
         // Перетворюємо рядок на число типу double за допомогою класу Double
-
+        Double parsedSensorData = Double.parseDouble(sensorReadingText);
 
         // Перевіряємо, чи є отримане значення «не числом» (NaN)
-
+        boolean isNaN = Double.isNaN(parsedSensorData);
 
         // Виводимо результат перевірки (true/false)
-
+        System.out.println(isNaN);
     }
 }
