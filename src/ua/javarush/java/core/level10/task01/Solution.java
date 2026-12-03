@@ -6,9 +6,9 @@ public class Solution {
         String playerScoreText = "500";
 
         // Перетворимо рядок на int, використовуючи клас-обгортку Integer
-
+        int actualPlayerScore = Integer.parseInt(playerScoreText);
 
         // Виводимо результат, щоб перевірити успішність перетворення
-
+        System.out.println(actualPlayerScore);
     }
 }
