@@ -12,8 +12,18 @@ public class Solution {
         String command = console.nextLine().trim(); // Прибираємо зайві пробіли по краях
 
         // Обробляємо введену команду за допомогою класичного switch
-
-
-
+        switch (command) {
+            case "start":
+                System.out.println("Запуск!");
+                break;
+            case "stop":
+                System.out.println("Зупинка");
+                break;
+            case "exit":
+                System.out.println("Вихід");
+                break;
+            default:
+                System.out.println("Невідома команда");
+        }
     }
 }
