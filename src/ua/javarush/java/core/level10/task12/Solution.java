@@ -17,14 +17,26 @@ public class Solution {
         System.out.println("Введіть операцію (+, -, *, /):");
         char op = console.next().charAt(0); // Беремо перший символ введеного рядка
 
-        int result; // Тут зберігатимемо результат обчислення
+        int result = 0; // Тут зберігатимемо результат обчислення
 
         // Класичний switch за символом операції
-
-
-
+        switch (op) {
+            case '+':
+                result = a + b;
+                break;
+            case '-':
+                result = a - b;
+                break;
+            case '*':
+                result = a * b;
+                break;
+            case '/':
+                result = a / b;
+                break;
+            default:
+                System.out.println("Невідома операція");
+        }
         
-
         // Виводимо результат обчислення
         System.out.println(result);
     }
