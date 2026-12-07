@@ -6,9 +6,14 @@ public class Solution {
         String droneCommand = "pause";
 
         // Використовуємо сучасний switch-вираз для визначення статусу дрона
-
+        String droneStatusMessage = switch (droneCommand) {
+            case "start" -> "Запуск!";
+            case "stop" -> "Зупинка!";
+            case "pause" -> "Пауза...";
+            default -> "Невідома команда";
+        };
 
         // Виводимо повідомлення про статус дрона на екран
-
+        System.out.println(droneStatusMessage);
     }
 }
