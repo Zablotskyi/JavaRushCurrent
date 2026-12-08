@@ -6,9 +6,11 @@ import java.io.FileReader;
 public class Solution {
 
     // Метод оголошує викидання винятку: обробка помилки покладається на код, що викликає
-
+    public static void accessSecretDocument(String documentPath) throws FileNotFoundException {
         // Пробуємо відкрити файл за вказаним шляхом.
+        FileReader fileReader = new FileReader(documentPath);
         // Якщо файл не знайдено, конструктор FileReader викине FileNotFoundException.
+    }
 
 
 
