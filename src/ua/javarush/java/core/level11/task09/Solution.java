@@ -4,10 +4,12 @@ public class Solution {
     public static void main(String[] args) {
 
         // Виконуємо ділення 10 на 2 і виводимо результат
-
-
-        // Повідомлення про завершення роботи робота, яке буде виведено завжди
-
-
+        try {
+            var cleaningTime = 10 / 2;
+            System.out.println(cleaningTime);
+        } finally {
+            // Повідомлення про завершення роботи робота, яке буде виведено завжди
+            System.out.println("Робот завершив свою роботу. Виконання завершено.");
+        }
     }
 }
