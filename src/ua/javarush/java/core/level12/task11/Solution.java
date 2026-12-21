@@ -19,8 +19,13 @@ public class Solution {
         // 4) Виводимо кожен байт як символ, розділяючи пробілами
         char symbol;
         for (byte item : newArray) {
-            symbol = (char) item;
-            System.out.print(symbol + " ");
+            if (item != 74) {
+                symbol = (char) item;
+                System.out.print(symbol + " ");
+            } else {
+                symbol = (char) item;
+                System.out.println(symbol);
+            }
         }
     }
 }
