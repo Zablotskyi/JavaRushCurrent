@@ -13,13 +13,14 @@ public class Solution {
         String url = "https://httpbin.org/image/webp";
 
         // Створюємо клієнт HTTP (стандартна конфігурація)
-
+        HttpClient client = HttpClient.newHttpClient();
 
         // Готуємо GET-запит до потрібного URL
-
+        URI uri = URI.create(url);
+        HttpRequest request = HttpRequest.newBuilder(uri).build();
 
         // Надсилаємо запит і отримуємо відповідь як масив байтів (тіло — бінарні дані зображення)
-
+        HttpResponse<byte[]> response = client.send(request, HttpResponse.BodyHandlers.ofByteArray());
 
         int status = response.statusCode(); // Перевіряємо HTTP-статус
         if (status == 200) {
