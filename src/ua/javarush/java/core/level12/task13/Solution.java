@@ -12,6 +12,8 @@ public class Solution {
         // Ім’я файла, у який буде збережено зображення
         String fileName = "image01.png";
 
+        URL url = new URL(imageUrl);
+        Files.copy(url.openStream(), Path.of(fileName));
 
     }
 }
